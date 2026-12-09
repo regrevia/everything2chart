@@ -81,7 +81,11 @@ pages carry the finger numbers; `report.json` records how many were marked.
 
 ## Use it from DeepSeek Harness
 
-Install the bundle, then call the host tool `piano_score`:
+```sh
+dsh plugin --profile desktop add pianochart-dsh   # use --profile web for dsh web
+```
+
+Then call the host tool `piano_score`:
 
 ```json
 { "source": "https://example.com/track.mp3", "tier": "easy" }
