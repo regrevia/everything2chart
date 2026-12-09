@@ -82,7 +82,8 @@ pages carry the finger numbers; `report.json` records how many were marked.
 ## Use it from DeepSeek Harness
 
 ```sh
-dsh plugin --profile desktop add pianochart-dsh   # use --profile web for dsh web
+dsh plugin --profile desktop add pianochart-dsh   # desktop app
+dsh plugin --profile web add pianochart-dsh       # dsh web
 ```
 
 Then call the host tool `piano_score`:
