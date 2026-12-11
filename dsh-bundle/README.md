@@ -44,8 +44,9 @@ the Host recomposes — disabling and re-enabling the bundle is enough.
 
 ## Install
 
-```
-plugin_manager install_bundle <absolute path to this directory>
+```sh
+dsh plugin --profile desktop add pianochart-dsh   # desktop app
+dsh plugin --profile web add pianochart-dsh       # dsh web
 ```
 
 Or copy the directory into `~/.dsh/plugins/` and enable it from **Plugins**.
